@@ -1,0 +1,525 @@
+{
+  "nombre": "Dieta enero 2027",
+  "inicio": "2027-01-05",
+  "semanas": 4,
+  "objetivos": {
+    "kcal": 2000,
+    "proteina": 190,
+    "hidratos": 175,
+    "grasa": 60
+  },
+  "reglas": {
+    "comida_fuera": "De lunes a viernes, elegir en el restaurante una opción F1–F5 y marcar cuál se pidió",
+    "libres": "2 por semana: cena del miércoles y una comida o cena del fin de semana (se puede mover entre sábado y domingo)",
+    "intercambios": "Cualquier opción se puede cambiar por otra del mismo tipo",
+    "comer_fuera": [
+      "A la plancha, nada de rebozados ni fritos",
+      "Salsas y aliño aparte",
+      "Cambiar patatas fritas por ensalada",
+      "Postre: fruta o café sin azúcar",
+      "Bebida: agua o refresco zero"
+    ]
+  },
+  "comidas": [
+    {
+      "id": "F1",
+      "tipo": "comida_fuera",
+      "nombre": "Plato combinado: lomo o pechuga + 2 huevos a la plancha + ensalada",
+      "como_pedir": "Sin patatas fritas (o media ración) y 1 trozo de pan",
+      "kcal": 750,
+      "proteina": 60,
+      "hidratos": 35,
+      "grasa": 40,
+      "estimado": true
+    },
+    {
+      "id": "F2",
+      "tipo": "comida_fuera",
+      "nombre": "Menú: ensalada mixta + carne a la plancha",
+      "como_pedir": "Segundo con ensalada o verduras; fruta o café de postre",
+      "kcal": 730,
+      "proteina": 63,
+      "hidratos": 50,
+      "grasa": 30,
+      "estimado": true
+    },
+    {
+      "id": "F3",
+      "tipo": "comida_fuera",
+      "nombre": "Menú: legumbre + pescado a la plancha",
+      "como_pedir": "Plato normal de legumbre, sin pan; pescado con ensalada",
+      "kcal": 700,
+      "proteina": 58,
+      "hidratos": 60,
+      "grasa": 22,
+      "estimado": true
+    },
+    {
+      "id": "F4",
+      "tipo": "comida_fuera",
+      "nombre": "Menú: arroz o pasta + pollo a la plancha",
+      "como_pedir": "Primero en plato pequeño o media ración; pollo con ensalada",
+      "kcal": 720,
+      "proteina": 62,
+      "hidratos": 68,
+      "grasa": 18,
+      "estimado": true
+    },
+    {
+      "id": "F5",
+      "tipo": "comida_fuera",
+      "nombre": "Bocadillo de pechuga, lomo o atún con tomate + fruta",
+      "como_pedir": "Medio bocadillo de barra (~120 g de pan), sin mayonesa ni queso curado",
+      "kcal": 620,
+      "proteina": 47,
+      "hidratos": 80,
+      "grasa": 8,
+      "estimado": true
+    },
+    {
+      "id": "M1",
+      "tipo": "merienda",
+      "nombre": "Batido de proteína con plátano y avena",
+      "ingredientes": [
+        {
+          "nombre": "proteína en polvo",
+          "cantidad": 45,
+          "unidad": "g"
+        },
+        {
+          "nombre": "plátano",
+          "cantidad": 130,
+          "unidad": "g"
+        },
+        {
+          "nombre": "avena",
+          "cantidad": 40,
+          "unidad": "g"
+        },
+        {
+          "nombre": "leche de almendras",
+          "cantidad": 250,
+          "unidad": "ml"
+        }
+      ],
+      "kcal": 475,
+      "proteina": 43,
+      "hidratos": 53,
+      "grasa": 8
+    },
+    {
+      "id": "M2",
+      "tipo": "merienda",
+      "nombre": "Skyr con frutos rojos, avena y nueces",
+      "ingredientes": [
+        {
+          "nombre": "skyr",
+          "cantidad": 250,
+          "unidad": "g"
+        },
+        {
+          "nombre": "frutos rojos",
+          "cantidad": 200,
+          "unidad": "g"
+        },
+        {
+          "nombre": "avena",
+          "cantidad": 50,
+          "unidad": "g"
+        },
+        {
+          "nombre": "nueces",
+          "cantidad": 10,
+          "unidad": "g"
+        }
+      ],
+      "kcal": 490,
+      "proteina": 38,
+      "hidratos": 57,
+      "grasa": 11
+    },
+    {
+      "id": "M3",
+      "tipo": "merienda",
+      "nombre": "Sándwich de pavo y queso + una fruta",
+      "ingredientes": [
+        {
+          "nombre": "pan de molde integral",
+          "cantidad": 90,
+          "unidad": "g"
+        },
+        {
+          "nombre": "pechuga de pavo (fiambre)",
+          "cantidad": 160,
+          "unidad": "g"
+        },
+        {
+          "nombre": "queso en lonchas light",
+          "cantidad": 20,
+          "unidad": "g"
+        },
+        {
+          "nombre": "tomate",
+          "cantidad": 50,
+          "unidad": "g"
+        },
+        {
+          "nombre": "fruta (manzana, pera…)",
+          "cantidad": 140,
+          "unidad": "g"
+        }
+      ],
+      "kcal": 509,
+      "proteina": 46,
+      "hidratos": 58,
+      "grasa": 10
+    },
+    {
+      "id": "M4",
+      "tipo": "merienda",
+      "nombre": "Tostadas de pavo y tomate + yogur proteico",
+      "ingredientes": [
+        {
+          "nombre": "pan de barra",
+          "cantidad": 90,
+          "unidad": "g"
+        },
+        {
+          "nombre": "pechuga de pavo (fiambre)",
+          "cantidad": 130,
+          "unidad": "g"
+        },
+        {
+          "nombre": "tomate",
+          "cantidad": 80,
+          "unidad": "g"
+        },
+        {
+          "nombre": "yogur proteico",
+          "cantidad": 120,
+          "unidad": "g"
+        },
+        {
+          "nombre": "aceite de oliva",
+          "cantidad": 5,
+          "unidad": "ml"
+        }
+      ],
+      "kcal": 493,
+      "proteina": 45,
+      "hidratos": 55,
+      "grasa": 10
+    },
+    {
+      "id": "M5",
+      "tipo": "merienda",
+      "nombre": "Queso batido 0 % con proteína, fruta y avena",
+      "ingredientes": [
+        {
+          "nombre": "queso fresco batido 0 %",
+          "cantidad": 250,
+          "unidad": "g"
+        },
+        {
+          "nombre": "proteína en polvo",
+          "cantidad": 25,
+          "unidad": "g"
+        },
+        {
+          "nombre": "plátano",
+          "cantidad": 120,
+          "unidad": "g"
+        },
+        {
+          "nombre": "avena",
+          "cantidad": 40,
+          "unidad": "g"
+        }
+      ],
+      "kcal": 470,
+      "proteina": 46,
+      "hidratos": 58,
+      "grasa": 5
+    },
+    {
+      "id": "D1",
+      "tipo": "cena",
+      "nombre": "Fajitas de pollo",
+      "ingredientes": [
+        {
+          "nombre": "tortillas de trigo",
+          "cantidad": 3,
+          "unidad": "ud"
+        },
+        {
+          "nombre": "pechuga de pollo/pavo",
+          "cantidad": 290,
+          "unidad": "g"
+        },
+        {
+          "nombre": "pimiento y cebolla",
+          "cantidad": 150,
+          "unidad": "g"
+        },
+        {
+          "nombre": "queso en lonchas light",
+          "cantidad": 20,
+          "unidad": "g"
+        },
+        {
+          "nombre": "aceite de oliva",
+          "cantidad": 5,
+          "unidad": "ml"
+        }
+      ],
+      "kcal": 819,
+      "proteina": 84,
+      "hidratos": 69,
+      "grasa": 21,
+      "tambien_como_comida_finde": true
+    },
+    {
+      "id": "D2",
+      "tipo": "cena",
+      "nombre": "Hamburguesa casera de pollo con pan brioche + patatas al horno",
+      "ingredientes": [
+        {
+          "nombre": "pan brioche",
+          "cantidad": 1,
+          "unidad": "ud"
+        },
+        {
+          "nombre": "pechuga de pollo/pavo",
+          "cantidad": 300,
+          "unidad": "g"
+        },
+        {
+          "nombre": "queso en lonchas light",
+          "cantidad": 20,
+          "unidad": "g"
+        },
+        {
+          "nombre": "tomate",
+          "cantidad": 50,
+          "unidad": "g"
+        },
+        {
+          "nombre": "patata",
+          "cantidad": 230,
+          "unidad": "g"
+        },
+        {
+          "nombre": "aceite de oliva",
+          "cantidad": 10,
+          "unidad": "ml"
+        }
+      ],
+      "kcal": 844,
+      "proteina": 85,
+      "hidratos": 71,
+      "grasa": 22,
+      "tambien_como_comida_finde": true
+    },
+    {
+      "id": "D3",
+      "tipo": "cena",
+      "nombre": "Revuelto de huevo y claras con gulas y verdura + pan",
+      "ingredientes": [
+        {
+          "nombre": "huevos",
+          "cantidad": 2,
+          "unidad": "ud"
+        },
+        {
+          "nombre": "claras",
+          "cantidad": 450,
+          "unidad": "g"
+        },
+        {
+          "nombre": "gulas",
+          "cantidad": 80,
+          "unidad": "g"
+        },
+        {
+          "nombre": "verduras",
+          "cantidad": 200,
+          "unidad": "g"
+        },
+        {
+          "nombre": "pan de barra",
+          "cantidad": 100,
+          "unidad": "g"
+        },
+        {
+          "nombre": "aceite de oliva",
+          "cantidad": 5,
+          "unidad": "ml"
+        }
+      ],
+      "kcal": 845,
+      "proteina": 85,
+      "hidratos": 71,
+      "grasa": 24,
+      "tambien_como_comida_finde": true
+    },
+    {
+      "id": "D4",
+      "tipo": "cena",
+      "nombre": "Merluza al horno con patata y verduras",
+      "ingredientes": [
+        {
+          "nombre": "merluza",
+          "cantidad": 430,
+          "unidad": "g"
+        },
+        {
+          "nombre": "patata",
+          "cantidad": 350,
+          "unidad": "g"
+        },
+        {
+          "nombre": "verduras",
+          "cantidad": 200,
+          "unidad": "g"
+        },
+        {
+          "nombre": "aceite de oliva",
+          "cantidad": 15,
+          "unidad": "ml"
+        }
+      ],
+      "kcal": 806,
+      "proteina": 84,
+      "hidratos": 70,
+      "grasa": 20,
+      "tambien_como_comida_finde": true
+    },
+    {
+      "id": "D5",
+      "tipo": "cena",
+      "nombre": "Pasta de garbanzo con soja texturizada, pollo y verduras",
+      "ingredientes": [
+        {
+          "nombre": "pasta de garbanzo (seca)",
+          "cantidad": 100,
+          "unidad": "g"
+        },
+        {
+          "nombre": "soja texturizada (seca)",
+          "cantidad": 60,
+          "unidad": "g"
+        },
+        {
+          "nombre": "pechuga de pollo/pavo",
+          "cantidad": 140,
+          "unidad": "g"
+        },
+        {
+          "nombre": "verduras",
+          "cantidad": 200,
+          "unidad": "g"
+        },
+        {
+          "nombre": "tomate",
+          "cantidad": 100,
+          "unidad": "g"
+        },
+        {
+          "nombre": "aceite de oliva",
+          "cantidad": 10,
+          "unidad": "ml"
+        }
+      ],
+      "kcal": 872,
+      "proteina": 88,
+      "hidratos": 72,
+      "grasa": 20,
+      "tambien_como_comida_finde": true
+    },
+    {
+      "id": "D6",
+      "tipo": "cena",
+      "nombre": "Arroz con pollo y verduras",
+      "ingredientes": [
+        {
+          "nombre": "arroz (crudo)",
+          "cantidad": 80,
+          "unidad": "g"
+        },
+        {
+          "nombre": "pechuga de pollo/pavo",
+          "cantidad": 330,
+          "unidad": "g"
+        },
+        {
+          "nombre": "verduras",
+          "cantidad": 200,
+          "unidad": "g"
+        },
+        {
+          "nombre": "aceite de oliva",
+          "cantidad": 15,
+          "unidad": "ml"
+        }
+      ],
+      "kcal": 838,
+      "proteina": 86,
+      "hidratos": 72,
+      "grasa": 21,
+      "tambien_como_comida_finde": true
+    },
+    {
+      "id": "LIBRE",
+      "tipo": "libre",
+      "nombre": "Comida libre",
+      "kcal": 1300,
+      "proteina": 50,
+      "hidratos": 130,
+      "grasa": 60,
+      "estimado": true,
+      "reglas": [
+        "Es una comida libre, no un día libre",
+        "Un plato principal y postre o un par de copas, sin atracón",
+        "Mejor si incluye proteína"
+      ]
+    }
+  ],
+  "semana_tipo": {
+    "lunes": {
+      "comida": "FUERA",
+      "merienda": "M1",
+      "cena": "D1"
+    },
+    "martes": {
+      "comida": "FUERA",
+      "merienda": "M2",
+      "cena": "D4"
+    },
+    "miercoles": {
+      "comida": "FUERA",
+      "merienda": "M3",
+      "cena": "LIBRE"
+    },
+    "jueves": {
+      "comida": "FUERA",
+      "merienda": "M1",
+      "cena": "D3"
+    },
+    "viernes": {
+      "comida": "FUERA",
+      "merienda": "M4",
+      "cena": "D2"
+    },
+    "sabado": {
+      "comida": "D6",
+      "merienda": "M5",
+      "cena": "D5"
+    },
+    "domingo": {
+      "comida": "LIBRE",
+      "merienda": "M2",
+      "cena": "D4"
+    }
+  },
+  "nota": "Cantidades en crudo. Valores aproximados calculados con tablas de composición estándar; las comidas fuera y libres son estimaciones."
+}
