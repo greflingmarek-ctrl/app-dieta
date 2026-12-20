@@ -2,6 +2,8 @@
 
 App para el móvil con tu plan de dieta (`plan.json`). Funciona sin conexión, se instala en iPhone y Android y guarda tus datos solo en el móvil.
 
+**Dirección:** <https://greflingmarek-ctrl.github.io/app-dieta/>. Está publicada con GitHub Pages desde la rama `main`: cada subida a `main` se publica sola en uno o dos minutos.
+
 ## Pantallas
 
 - **Hoy**: las comidas del día con ingredientes, gramos, kcal y macros, una casilla «Hecha» en cada una y barras de kcal y proteína consumidas frente al objetivo. Puedes elegir la comida fuera (F1–F5) y cambiar cualquier comida por otra del mismo tipo. Con ‹ › pasas de día.
